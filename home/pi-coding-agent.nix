@@ -13,8 +13,8 @@
       "npm:pi-subagents@0.84.0"
       "npm:pi-lens@4.4.5"
       "npm:pi-simplify@0.2.3"
-      "npm:pi-memory@0.4.2"
       "npm:pi-powerline-footer@0.20.2"
+      "npm:pi-memory@0.4.2"
       "npm:billion-context@0.1.211"
     ];
   };
@@ -41,7 +41,8 @@
         ];
       };
       ollama = {
-        baseUrl = "http://localhost:11434/v1";
+        # baseUrl = "http://host.containers.internal:11434/v1";
+        baseUrl = "http://127.0.0.1:11434/v1";
         api = "openai-completions";
         apiKey = "ollama";
         models = [
@@ -57,7 +58,10 @@
     RUN apt-get update \
       && apt-get install -y --no-install-recommends bash ca-certificates git ripgrep fd-find \
       && rm -rf /var/lib/apt/lists/*
+
     RUN npm install -g --ignore-scripts @earendil-works/pi-coding-agent
+
+    RUN npm install -g @tobilu/qmd
 
     WORKDIR /workspace
     ENTRYPOINT ["pi"]

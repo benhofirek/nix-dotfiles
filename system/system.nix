@@ -114,6 +114,13 @@
   hardware.i2c.enable = true;
   hardware.graphics.enable = true;
 
+  # Fix hardcoded bash scripts
+  system.activationScripts.binbash = ''
+    mkdir -p /bin
+    chmod 0755 /bin
+    ln -sfn ${pkgs.bash}/bin/bash /bin/bash
+  '';
+
   environment.sessionVariables = {
     NIXOS_OZONE_WL = "1";
     WLR_NO_HARDWARE_CURSORS = "1";

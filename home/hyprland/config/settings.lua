@@ -4,6 +4,11 @@ hl.env("HYPRCURSOR_SIZE", "24")
 
 -- Global Hyprland configuration
 hl.config({
+
+   render = {
+      cm_auto_hdr = 0
+   },
+
     animations = {
         enabled = false,
     },
@@ -26,7 +31,6 @@ hl.config({
         smart_split = false,
         smart_resizing = true,
         permanent_direction_override = false,
-        special_scale_factor = 1.0,
         split_width_multiplier = 1.0,
         use_active_for_splits = true,
         default_split_ratio = 1.0,
@@ -41,7 +45,7 @@ hl.config({
 
     input = {
       repeat_rate  = 60,
-      repeat_delay = 300,
+      repeat_delay = 350,
       sensitivity  = -0.35,
       accel_profile = "adaptive",
     },

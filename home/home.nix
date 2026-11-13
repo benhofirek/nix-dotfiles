@@ -28,6 +28,7 @@
   nix.nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];
 
   services.playerctld.enable = true;
+  services.tldr-update.enable = true;
 
   home.packages = with pkgs; [
     # ── Core CLI ──────────────────────────────
@@ -46,6 +47,11 @@
     nftables
     netcat
     dig
+
+    # ── Random ────────────────────────────────
+    anki-bin
+    qpdf
+    poppler-utils
 
     # ── Search & text processing ──────────────
     jq
@@ -78,7 +84,6 @@
     entr
     hyperfine
     tokei
-    lima
     ethtool
     opentofu
     appimage-run
@@ -90,6 +95,7 @@
     kubecolor
     kubectx
     kubernetes-helm
+    argocd
 
     # ── Nix tooling ───────────────────────────
     comma
@@ -135,6 +141,7 @@
     slack
     libreoffice
     kdePackages.dolphin
+    postman
 
     # ── Lang: Nix ─────────────────────────────
     nixd

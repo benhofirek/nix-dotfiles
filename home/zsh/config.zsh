@@ -59,6 +59,9 @@ bindkey '^K' kill-line
 
 # Aliases
 
+# Lima
+alias lima=limactl
+
 # K8s
 alias k=kubectl
 
@@ -77,9 +80,10 @@ alias n='nvim'
 alias stenodev='find ~/steno-dictionary/steno -name "*.steno" | entr -c ~/steno-dictionary/scripts/checker/target/release/checker'
 
 # Completions
-eval "$(omp completions zsh)"
+#source <(omp completions zsh)
 source <(helm completion zsh)
 source <(kubectl completion zsh)
+source <(argocd completion zsh)
 source <(kind completion zsh)
 
 # Tuicr
