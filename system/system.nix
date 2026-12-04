@@ -58,6 +58,7 @@
       "video"
       "audio"
       "i2c"
+      "kvm"
     ];
 
     shell = pkgs.bashInteractive;

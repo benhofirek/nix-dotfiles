@@ -52,6 +52,11 @@
     anki-bin
     qpdf
     poppler-utils
+    nmap
+    openvpn
+    openvpn3
+    android-studio
+    genymotion
 
     # ── Search & text processing ──────────────
     jq
